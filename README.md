@@ -1,5 +1,5 @@
 # 💫 About Me:
-### Hi, I'm Ayush Tiwari 👋<br><br>I'm a Computer Science & Engineering student interested in software development, Artificial Intelligence, and building practical technology solutions. I enjoy learning new technologies and turning ideas into real-world projects.<br><br>**Interests:** Python, AI/ML, RAG, Software Development & Problem Solving.<br><br>**Languages & Technologies:** Python, C, C++, Java, HTML, CSS, JavaScript.🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+### Hi, I'm Ayush Tiwari 👋<br><br>I'm a Computer Science & Engineering student interested in software development, Artificial Intelligence, and building practical technology solutions. I enjoy learning new technologies and turning ideas into real-world projects.<br><br>**Interests:** Python, AI/ML, RAG, Software Development & Problem Solving.<br><br>**Languages & Technologies:** Python, C, C++, Java, HTML, CSS, JavaScript.🔭 I’m currently working on<br>👯 🌱 I’m currently learning<br>
 
 
 ## 🌐 Socials:
